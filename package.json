@@ -1,0 +1,41 @@
+{
+  "name": "oop-review-desk",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Paste a class or module, get a strict, scoped review of its OOP design — SOLID, encapsulation, coupling, composition — as structured findings with concrete fixes.",
+  "keywords": [
+    "code-review",
+    "oop",
+    "solid-principles",
+    "claude",
+    "anthropic",
+    "nextjs",
+    "static-analysis",
+    "design-review"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/najeewalker1-ctrl/oop-review-desk.git"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "refine": "node scripts/refine-prompt.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "5.5.4",
+    "@types/node": "20.14.15",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "vitest": "4.1.11"
+  }
+}

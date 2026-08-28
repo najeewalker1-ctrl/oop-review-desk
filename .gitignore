@@ -1,0 +1,23 @@
+# dependencies
+node_modules
+
+# next.js
+.next
+out
+next-env.d.ts
+
+# env
+.env
+.env.local
+.env.*.local
+
+# local runtime data (feedback log, prompt proposals)
+data
+
+# logs
+dev.log
+*.log
+
+# misc
+.DS_Store
+coverage
